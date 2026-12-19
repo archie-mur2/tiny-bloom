@@ -4,3 +4,4 @@ services:
     ports:
       - '6379:6379'
     command: redis-server --appendonly yes
+# rev 8 (2026-12-19): fix config (check=187ms, ref=8724)
